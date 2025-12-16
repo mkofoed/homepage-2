@@ -16,7 +16,7 @@ whitenoise = "^6.7.0"
 ipython = "^8.25.0"
 django-markdownx = "4.0.7"
 psycopg2-binary = "^2.9.9"
-django-allauth = "^0.63.3"
+django-allauth = "^65.13.0"
 sentry-sdk = {extras = ["django"], version = "^2.8.0"}
 
 
